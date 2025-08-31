@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <center><table border="0" cellpadding="80">
+    <tr>
+  <td>
+  <form>
+        <h1>STUDENT REGISTRATION FORM</h1>
+      <label>FIRST NAME: <input type="text" size="15" maxlength="30"> (max 30 characters a-z and A-Z) </label>
+      <br>
+      <br>
+      <label>LAST NAME: <input type="text" size="15" maxlength="30"> (max 30 characters a-z and A-Z) </label>
+      <br>
+      <br>
+      <label>DATE OF BIRTH: <input type="date" size="15" maxlength="30"> </label>
+       <br>
+      <br>
+      <label>EMAIL ID: <input type="email"> </label>
+      <br>
+      <br>
+      <label>GENDER:
+        <br>
+        <input type="radio" name="GENDER">Male<input type="radio" name="GENDER">Female</label>
+        <br>
+        <p>ADDRESS:</p>
+      <textarea name="ADDRESS" cols="40" rows="5"></textarea>
+      <br>
+      <br>
+      <label>CITY: <input type="text" size="15" maxlength="30"> (max 30 characters a-z and A-Z) </label>
+      <br>
+      <br>
+      <label>PIN CODE: <input type="number" maxlength="6"> (6 digit number) </label>
+      <br>
+      <br>
+      <label>STATE: <input type="text" size="15" maxlength="30"> (max 30 characters a-z and A-Z) </label>
+       <br>
+      <br>
+      <label>COUNTRY:<select name="COUNTRY">
+        <option>Pakistan</option> <option>India</option> <option>Australia</option><option>USA</option>
+      </select></label>
+      <br>
+      <br>
+       <label multiple="multiple">HOBIES:
+        <input type="checkbox" checked="checked">Cricket
+        <input type="checkbox">Football 
+        <input type="checkbox">Singing
+        <input type="checkbox">Hockey
+        <input type="checkbox">Other <input type="text">    
+       </label>
+       <br>
+       <p>QUALIFICATION</p>
+       <table>
+        <tr><th>SI.No.</th><th>Examination</th><th>Board</th><th>Percentage</th><th>Year Of Passing</th>
+        <tr><th>1</th><td>Class X</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+        <tr><th>2</th><td>Class XII</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+        <tr><th>3</th><td>Graduation</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+        <tr><th>4</th><td>Masters</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+        <tr><th></th><td></td><td>(10 char max)<td>(upto 2 decimal)</td><td></td></tr>
+       </table>
+        <br>
+        <label multiple="multiple">COURCES APPLIED FOR: 
+         BCA<input type="radio">
+        B.Com<input type="radio">
+        B.Sc<input type="radio">
+        B.A<input type="radio">
+        <br>
+          <br>
+         <center> <button>SUBMIT</button> <button>RESET</button></center>
+</form>
+</td>
+</tr>
+  </table></center>
+</body>
+</html>
